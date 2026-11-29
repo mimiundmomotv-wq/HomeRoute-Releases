@@ -65,16 +65,16 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
 | Left mouse button | On foot: squirt water (the tank refills by itself) |
 | Right mouse button | On foot: view through your eyes / from behind |
 
-A gamepad works too (Xbox-compatible, also the Steam Deck); its buttons are listed in `README-players.txt` in the game folder.
+A gamepad works too (Xbox-compatible, also the Steam Deck); its buttons are listed in `README-players.txt` in the game folder. On foot: hold **B** to run, **D-pad left** calls the car (since 0.1.1).
 
 ### 5. Play together (home network)
 Since version 0.1.0 you can play together with others in the same home network (Wi-Fi or cable), each on their own computer or Steam Deck. **Everyone needs the same version.**
 
 1. **One player hosts:** "Choose area" → pick an area → **"Host game"**. If the others don't have this area, tick **"Give the area to players who don't have it"** first (they then get the whole map, including where it is: see [Privacy](#privacy)).
-2. **The others join:** **"Play together"** on the start screen lists the games in your network → pick the game → **"Join"** (or **"Get area"** first if you don't have it). Type your name there; pick your figure and colour beside it.
+2. **The others join:** **"Play together"** on the start screen lists the games in your network → pick the game → **"Join"** (or **"Get area"** first if you don't have it). Type your name there; pick your figure and colour beside it. **Every player has their own colour, first come, first served:** colours others already have are greyed out; you can switch to a free one during the game (Esc → Settings or the map).
 3. **Not listed?** Guest Wi-Fi or a firewall may block it: type the address the host's screen shows under **"Join by address"**. The game uses UDP ports 7777 and 7778, and 7779 for sharing an area.
 
-Everyone drives their own car and walks with their own figure. Press **F** next to another player's car to ride along. Bump into each other, race, or soak each other with the water pistol: nobody loses anything. *Esc* and the map don't pause the game for the others.
+Everyone drives their own car and walks with their own figure, and you hear the others' cars around you. Press **F** next to another player's car to ride along (the driver sees your name over their car). Bump into each other, race, or soak each other with the water pistol: nobody loses anything. *Esc* and the map don't pause the game for the others.
 
 ### Your data, uninstalling, updating
 - Your areas, settings and marks are in `~/.config/Epic/HomeRoute/` (a hidden folder in your home folder; **Ctrl+H** shows hidden files).
