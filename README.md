@@ -1,5 +1,8 @@
 # Home Route – Downloads
 
+> **0.1.2 was withdrawn on 1 December 2026; 0.1.1 is the current version again.** Rebuilding an area without its downloaded data lost the trees, and areas in Germany got dune sand far from any coast. Both are fixed for 0.1.4. Details in the [0.1.1 release notes](https://github.com/mimiundmomotv-wq/HomeRoute-Releases/releases/tag/v0.1.1).
+> *0.1.2 wurde am 1. Dezember 2026 zurückgezogen; 0.1.1 ist wieder aktuell. Details in den Notizen zu 0.1.1.*
+
 Drive and walk through real places, built on your PC from open map data.
 
 **[➜ Download the latest version](https://github.com/mimiundmomotv-wq/HomeRoute-Releases/releases/latest)**
@@ -42,8 +45,8 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
 
 ### 4. Play
 - **First time:** "Choose area" → "Starter Town" → **"Drive"**: a made-up village, playable at once.
-- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia** and **Mecklenburg-Vorpommern** (Germany, including the Baltic coast); other German states as far as they publish open 3D building data. Since 0.1.2 also in the **Netherlands**, with the tides at the coast; a whole island fits into one map.
-- **Choppy?** Choose **Low** in "Settings" (it also switches the clouds off; "Clouds" has its own switch there).
+- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia** and **Mecklenburg-Vorpommern** (Germany, including the Baltic coast); other German states as far as they publish open 3D building data.
+- **Choppy?** Choose **Low** in "Settings".
 
 **Keys and gamepad**
 
@@ -84,7 +87,7 @@ Everyone drives their own car and walks with their own figure, and you hear the 
 ### Your data, uninstalling, updating
 - Your areas, settings and marks are in `~/.config/Epic/HomeRoute/` (a hidden folder in your home folder; **Ctrl+H** shows hidden files).
 - **Uninstall:** delete the `HomeRoute-…-Linux-x86_64` folder, and `~/.config/Epic/HomeRoute/` too if you want your areas and settings gone.
-- **Update:** download and unpack the new version; your areas are kept. When a new version builds an area better, the area list says so: select it and press **"Rebuild..."** (0.1.2 does this for its map fixes).
+- **Update:** download and unpack the new version; your areas are kept.
 
 ### If something goes wrong
 - **Doesn't start / black screen:** update your graphics driver; start it from a terminal (`./HomeRoute.sh`) to see the error.
@@ -138,7 +141,7 @@ Nothing is sent by the game itself. If you want to see what is inside, open the 
 - **Your rights:** you can ask what is stored, have it corrected or deleted, and withdraw your consent at any time by writing to the address above. You can also complain to a data protection authority.
 - **Email:** the address is a Gmail address, so your email is processed by Google.
 - **Asking for the USB stick image:** your email address and message are only used to answer your request, and deleted afterwards (legal basis: your request, Art. 6 (1) b GDPR). Logs you send from the stick are treated like feedback (above).
-- **What the game sends by itself:** nothing about you to the developer or anyone on the internet. When you search for a place under *New area*, the search text goes to OpenStreetMap's Nominatim service; creating an area downloads map data from the open-data servers of OpenStreetMap, the German states and, for areas in the Netherlands, PDOK and 3DBAG. Like any website, these see your IP address.
+- **What the game sends by itself:** nothing about you to the developer or anyone on the internet. When you search for a place under *New area*, the search text goes to OpenStreetMap's Nominatim service; creating an area downloads map data from the open-data servers of OpenStreetMap, the German states. Like any website, these see your IP address.
 - **Playing together** stays in your home network: a hosted game is announced there with the host's name and the area's name, and the players in a game see each other's names, figures, colours and where they are on the map. Only if the host ticks *Give the area to players who don't have it*, players who join get the area itself, which shows where it is.
 
 
@@ -153,8 +156,8 @@ Nothing is sent by the game itself. If you want to see what is inside, open the 
 - **Deine Rechte:** Du kannst jederzeit über die Adresse oben Auskunft verlangen, Daten berichtigen oder löschen lassen und deine Einwilligung widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.
 - **E-Mail:** Die Adresse ist eine Gmail-Adresse, deine E-Mail wird also von Google verarbeitet.
 - **USB-Stick-Abbild anfragen:** Deine E-Mail-Adresse und Nachricht werden nur genutzt, um deine Anfrage zu beantworten, und danach gelöscht (Rechtsgrundlage: deine Anfrage, Art. 6 Abs. 1 lit. b DSGVO). Protokolle vom Stick, die du schickst, werden wie Feedback behandelt (oben).
-- **Was das Spiel selbst sendet:** nichts über dich an den Entwickler oder sonst jemanden im Internet. Suchst du unter *New area* nach einem Ort, geht der Suchtext an den Dienst Nominatim von OpenStreetMap; beim Erstellen eines Gebiets werden Kartendaten von den Open-Data-Servern von OpenStreetMap und der Bundesländer geladen, für Gebiete in den Niederlanden von PDOK und 3DBAG. Wie jede Website sehen diese Server deine IP-Adresse.
+- **Was das Spiel selbst sendet:** nichts über dich an den Entwickler oder sonst jemanden im Internet. Suchst du unter *New area* nach einem Ort, geht der Suchtext an den Dienst Nominatim von OpenStreetMap; beim Erstellen eines Gebiets werden Kartendaten von den Open-Data-Servern von OpenStreetMap und der Bundesländer geladen. Wie jede Website sehen diese Server deine IP-Adresse.
 - **Zusammen spielen** bleibt in deinem Heimnetz: Ein eröffnetes Spiel wird dort mit dem Namen des Gastgebers und dem Namen des Gebiets angekündigt, und die Mitspieler sehen gegenseitig Namen, Figuren, Farben und wo sie auf der Karte sind. Nur wenn der Gastgeber *Give the area to players who don't have it* ankreuzt, bekommen beitretende Spieler das Gebiet selbst, das zeigt, wo es liegt.
 
 ---
-Licences: game code MIT, own assets CC BY-SA 4.0 / CC0. Map data © OpenStreetMap contributors (ODbL); geodata of the German states and of the Netherlands under their open licences (see Credits in the game). Built with Unreal Engine. This repository only holds the downloads.
+Licences: game code MIT, own assets CC BY-SA 4.0 / CC0. Map data © OpenStreetMap contributors (ODbL); geodata of the German states under their open licences (see Credits in the game). Built with Unreal Engine. This repository only holds the downloads.
