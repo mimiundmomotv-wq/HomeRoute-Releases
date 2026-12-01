@@ -45,27 +45,32 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
 - **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia** and **Mecklenburg-Vorpommern** (Germany, including the Baltic coast); other German states as far as they publish open 3D building data. Since 0.1.2 also in the **Netherlands**, with the tides at the coast; a whole island fits into one map.
 - **Choppy?** Choose **Low** in "Settings" (it also switches the clouds off; "Clouds" has its own switch there).
 
-**Keys**
+**Keys and gamepad**
 
-| Key | What it does |
-|---|---|
-| W / S | Accelerate / brake (on foot: forward / back) |
-| A / D | Steer (on foot: sideways) |
-| Space | Handbrake (on foot: jump) |
-| Mouse | Look around |
-| F | Get out / get in |
-| C | Call the car to you |
-| R | Reset the car |
-| H | Back to the start |
-| Tab | Map: mouse wheel zooms, right-drag moves, point at a street for its name; click a place or search a street to jump there |
-| V | Fly (F lands you on foot again) |
-| M | Mark a spot with a comment (for bug reports) |
-| Esc | Menu |
-| Q | On foot: water pistol out / away |
-| Left mouse button | On foot: squirt water (the tank refills by itself) |
-| Right mouse button | On foot: view through your eyes / from behind |
+A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth; pair a Bluetooth pad in your system's settings first) and the Steam Deck.
 
-A gamepad works too (Xbox-compatible, also the Steam Deck); its buttons are listed in `README-players.txt` in the game folder. On foot: hold **B** to run, **D-pad left** calls the car (since 0.1.1).
+| What it does | Keyboard / mouse | Gamepad |
+|---|---|---|
+| Accelerate / brake and reverse (on foot: forward / back) | W / S (or ↑ / ↓) | RT / LT (on foot: left stick) |
+| Steer (on foot: sideways) | A / D (or ← / →) | Left stick |
+| Look around | Mouse | Right stick |
+| Handbrake (on foot: jump) | Space | A |
+| Parking brake | P | D-pad left |
+| Get out / get in (next to another player's car: ride along) | F | Y |
+| Run (on foot) | hold Shift | hold B (or L3) |
+| Call the car to you | C | D-pad left (on foot) |
+| Reset the car | R | X |
+| Back to the start | H | D-pad down |
+| Map | Tab | View |
+| Fly (F lands you on foot again) | V | D-pad right |
+| Fly up / down; slower | E / Q; hold Ctrl | RB / LB; hold R3 |
+| Mark a spot with a comment (for bug reports) | M | D-pad up |
+| Menu | Esc | Menu |
+| Water pistol out / away (on foot) | Q | RB |
+| Squirt water (on foot; the tank refills by itself) | Left mouse button | RT |
+| View through your eyes / from behind (on foot) | Right mouse button | R3 |
+
+**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the gamepad's left stick moves the pointer, A clicks, B goes back and the right stick scrolls. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: Steam + X opens the on-screen keyboard).
 
 ### 5. Play together (home network)
 Since version 0.1.0 you can play together with others in the same home network (Wi-Fi or cable), each on their own computer or Steam Deck. **Everyone needs the same version.**
