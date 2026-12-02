@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.1.4 replaces 0.1.2, which was withdrawn on 1 December 2026.** After updating, rebuild each of your maps once (*Choose area* > *Rebuild...*): that brings all map fixes of 0.1.2 and 0.1.4.
-> *0.1.4 ersetzt das am 1. Dezember 2026 zurückgezogene 0.1.2. Nach dem Update jede Karte einmal neu bauen (Choose area > Rebuild...).*
+> **0.1.5 (2 December 2026) is a small fix release for 0.1.4.** Maps you rebuilt with 0.1.4 need no new rebuild. Coming from 0.1.1 or older (0.1.2 was withdrawn): rebuild each of your maps once (*Choose area* > *Rebuild...*).
+> *0.1.5 ist ein kleines Fehlerbehebungs-Release für 0.1.4. Mit 0.1.4 neu gebaute Karten brauchen keinen neuen Bau. Von 0.1.1 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...).*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -73,7 +73,7 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 | Squirt water (on foot; the tank refills by itself) | Left mouse button | RT |
 | View through your eyes / from behind (on foot) | Right mouse button | R3 |
 
-**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the gamepad's left stick moves the pointer, A clicks, B goes back and the right stick scrolls. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: Steam + X opens the on-screen keyboard).
+**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: Steam + X opens the on-screen keyboard).
 
 ### 5. Play together (home network)
 Since version 0.1.0 you can play together with others in the same home network (Wi-Fi or cable), each on their own computer or Steam Deck. **Everyone needs the same version.**
