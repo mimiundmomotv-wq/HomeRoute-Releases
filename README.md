@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.1.2 was withdrawn on 1 December 2026; 0.1.1 is the current version again.** Rebuilding an area without its downloaded data lost the trees, and areas in Germany got dune sand far from any coast. Both are fixed for 0.1.4. Details in the [0.1.1 release notes](https://github.com/mimiundmomotv-wq/HomeRoute-Releases/releases/tag/v0.1.1).
-> *0.1.2 wurde am 1. Dezember 2026 zurückgezogen; 0.1.1 ist wieder aktuell. Details in den Notizen zu 0.1.1.*
+> **0.1.4 replaces 0.1.2, which was withdrawn on 1 December 2026.** After updating, rebuild each of your maps once (*Choose area* > *Rebuild...*): that brings all map fixes of 0.1.2 and 0.1.4.
+> *0.1.4 ersetzt das am 1. Dezember 2026 zurückgezogene 0.1.2. Nach dem Update jede Karte einmal neu bauen (Choose area > Rebuild...).*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -160,4 +160,4 @@ Nothing is sent by the game itself. If you want to see what is inside, open the 
 - **Zusammen spielen** bleibt in deinem Heimnetz: Ein eröffnetes Spiel wird dort mit dem Namen des Gastgebers und dem Namen des Gebiets angekündigt, und die Mitspieler sehen gegenseitig Namen, Figuren, Farben und wo sie auf der Karte sind. Nur wenn der Gastgeber *Give the area to players who don't have it* ankreuzt, bekommen beitretende Spieler das Gebiet selbst, das zeigt, wo es liegt.
 
 ---
-Licences: game code MIT, own assets CC BY-SA 4.0 / CC0. Map data © OpenStreetMap contributors (ODbL); geodata of the German states under their open licences (see Credits in the game). Built with Unreal Engine. This repository only holds the downloads.
+Licences: game code MIT, own assets CC BY-SA 4.0 / CC0. Map data © OpenStreetMap contributors (ODbL); geodata of the German states and the Netherlands under their open licences, the Dutch large-scale base map (BGT) CC BY 4.0 (see Credits in the game). Built with Unreal Engine. This repository only holds the downloads.
