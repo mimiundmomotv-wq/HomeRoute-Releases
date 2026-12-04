@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.1.5 (2 December 2026) is a small fix release for 0.1.4.** Maps you rebuilt with 0.1.4 need no new rebuild. Coming from 0.1.1 or older (0.1.2 was withdrawn): rebuild each of your maps once (*Choose area* > *Rebuild...*).
-> *0.1.5 ist ein kleines Fehlerbehebungs-Release für 0.1.4. Mit 0.1.4 neu gebaute Karten brauchen keinen neuen Bau. Von 0.1.1 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...).*
+> **0.1.6 (4 December 2026) builds the same maps as 0.1.4 and 0.1.5**: maps you rebuilt with 0.1.4 or 0.1.5 need no new rebuild. Coming from 0.1.1 or older (0.1.2 was withdrawn): rebuild each of your maps once (*Choose area* > *Rebuild...*).
+> *0.1.6 baut dieselben Karten wie 0.1.4 und 0.1.5: mit 0.1.4 oder 0.1.5 neu gebaute Karten brauchen keinen neuen Bau. Von 0.1.1 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...).*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -73,13 +73,13 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 | Squirt water (on foot; the tank refills by itself) | Left mouse button | RT |
 | View through your eyes / from behind (on foot) | Right mouse button | R3 |
 
-**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: Steam + X opens the on-screen keyboard).
+**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. On the Steam Deck the gamepad also works in desktop mode (game started without Steam); in the map the D-pad moves the map. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: Steam + X opens the on-screen keyboard).
 
 ### 5. Play together (home network)
 Since version 0.1.0 you can play together with others in the same home network (Wi-Fi or cable), each on their own computer or Steam Deck. **Everyone needs the same version.**
 
 1. **One player hosts:** "Choose area" → pick an area → **"Host game"**. If the others don't have this area, tick **"Give the area to players who don't have it"** first (they then get the whole map, including where it is: see [Privacy](#privacy)).
-2. **The others join:** **"Play together"** on the start screen lists the games in your network → pick the game → **"Join"** (or **"Get area"** first if you don't have it). Type your name there; pick your figure and colour beside it. **Every player has their own colour, first come, first served:** colours others already have are greyed out; you can switch to a free one during the game (Esc → Settings or the map).
+2. **The others join:** **"Play together"** on the start screen lists the games in your network → pick the game → **"Join"** (or **"Get area"** first if you don't have it). Type your name there; pick your figure and colour beside it. **Every player has their own colour, first come, first served:** colours others already have are greyed out; 10 colours to pick from; you can switch to a free one during the game (Esc → Settings or the map). Traffic lights show the same colour for every player.
 3. **Not listed?** Guest Wi-Fi or a firewall may block it: type the address the host's screen shows under **"Join by address"**. The game uses UDP ports 7777 and 7778, and 7779 for sharing an area.
 
 Everyone drives their own car and walks with their own figure, and you hear the others' cars around you. Press **F** next to another player's car to ride along (the driver sees your name over their car). Bump into each other, race, or soak each other with the water pistol: nobody loses anything. *Esc* and the map don't pause the game for the others.
