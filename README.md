@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.1.6 (4 December 2026) builds the same maps as 0.1.4 and 0.1.5**: maps you rebuilt with 0.1.4 or 0.1.5 need no new rebuild. Coming from 0.1.1 or older (0.1.2 was withdrawn): rebuild each of your maps once (*Choose area* > *Rebuild...*).
-> *0.1.6 baut dieselben Karten wie 0.1.4 und 0.1.5: mit 0.1.4 oder 0.1.5 neu gebaute Karten brauchen keinen neuen Bau. Von 0.1.1 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...).*
+> **0.1.7 (5 December 2026) builds maps in a new way (map version 5)**: rebuild each of your maps once (*Choose area* > *Rebuild...*) to get the map fixes; the area list offers it. Your old map stays until the new one is ready.
+> *0.1.7 baut Karten neu (Kartenversion 5): jede Karte einmal neu bauen (Choose area > Rebuild...), damit die Kartenkorrekturen ankommen; die Liste bietet es an. Die alte Karte bleibt, bis die neue fertig ist.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -57,23 +57,26 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 | Accelerate / brake and reverse (on foot: forward / back) | W / S (or ↑ / ↓) | RT / LT (on foot: left stick) |
 | Steer (on foot: sideways) | A / D (or ← / →) | Left stick |
 | Look around | Mouse | Right stick |
-| Handbrake (on foot: jump) | Space | A |
+| Handbrake | Space | A |
+| Jump (car and on foot; can be switched off in Settings → Fun) | J (on foot: Space) | X |
 | Parking brake | P | D-pad left |
 | Get out / get in (next to another player's car: ride along) | F | Y |
-| Run (on foot) | hold Shift | hold B (or L3) |
-| Call the car to you | C | D-pad left (on foot) |
-| Reset the car | R | X |
+| Run (on foot) | hold Shift | hold A (L3: on / off) |
+| Call the car to you | C | B or D-pad left (on foot) |
+| Put the car back on its wheels | R | B (in the car) |
 | Back to the start | H | D-pad down |
 | Map | Tab | View |
 | Fly (F lands you on foot again) | V | D-pad right |
-| Fly up / down; slower | E / Q; hold Ctrl | RB / LB; hold R3 |
+| Fly up / down; faster / slower | E / Q; hold Shift / Ctrl | RB / LB; hold A or L3 / R3 |
 | Mark a spot with a comment (for bug reports) | M | D-pad up |
 | Menu | Esc | Menu |
 | Water pistol out / away (on foot) | Q | RB |
 | Squirt water (on foot; the tank refills by itself) | Left mouse button | RT |
 | View through your eyes / from behind (on foot) | Right mouse button | R3 |
 
-**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. On the Steam Deck the gamepad also works in desktop mode (game started without Steam); in the map the D-pad moves the map. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: Steam + X opens the on-screen keyboard).
+**In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. On the Steam Deck the gamepad also works in desktop mode (game started without Steam); in the map the D-pad moves the map. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: marking with the controls brings up Steam's keyboard; Steam + X opens and closes it).
+
+**Fun settings:** the car is made of rubber: after a crash or a hard landing it squashes and springs back (only for the eye). Settings → Fun switches the car jump and the rubber car off, each on its own.
 
 ### 5. Play together (home network)
 Since version 0.1.0 you can play together with others in the same home network (Wi-Fi or cable), each on their own computer or Steam Deck. **Everyone needs the same version.**
