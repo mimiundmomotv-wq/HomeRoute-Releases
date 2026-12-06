@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.1.7 (5 December 2026) builds maps in a new way (map version 5)**: rebuild each of your maps once (*Choose area* > *Rebuild...*) to get the map fixes; the area list offers it. Your old map stays until the new one is ready.
-> *0.1.7 baut Karten neu (Kartenversion 5): jede Karte einmal neu bauen (Choose area > Rebuild...), damit die Kartenkorrekturen ankommen; die Liste bietet es an. Die alte Karte bleibt, bis die neue fertig ist.*
+> **0.1.8 (6 December 2026) builds the same maps as 0.1.7 (map version 5)**: maps you rebuilt with 0.1.7 need no new rebuild. Coming from 0.1.6 or older: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it.
+> *0.1.8 baut dieselben Karten wie 0.1.7 (Kartenversion 5): mit 0.1.7 neu gebaute Karten brauchen keinen neuen Bau. Von 0.1.6 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -59,6 +59,9 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 | Look around | Mouse | Right stick |
 | Handbrake | Space | A |
 | Jump (car and on foot; can be switched off in Settings → Fun) | J (on foot: Space) | X |
+| Tricks in the air: spin (left / right), flip (up / down) | ↑ ↓ ← → | Right stick |
+| Roll in the air | hold Space + ← / → | hold A + right stick |
+| Turbo (when the boost bar is full) | Shift | LB |
 | Parking brake | P | D-pad left |
 | Get out / get in (next to another player's car: ride along) | F | Y |
 | Run (on foot) | hold Shift | hold A (L3: on / off) |
@@ -76,7 +79,11 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 
 **In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. On the Steam Deck the gamepad also works in desktop mode (game started without Steam); in the map the D-pad moves the map. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: marking with the controls brings up Steam's keyboard; Steam + X opens and closes it).
 
-**Fun settings:** the car is made of rubber: after a crash or a hard landing it squashes and springs back (only for the eye). Settings → Fun switches the car jump and the rubber car off, each on its own.
+**Stunt points:** a trick scores, a plain jump does not. Spin, flip or roll the car in the air, fly over railings, water or roads, or turn it round with the handbrake from about 20 km/h (HANDBRAKE 180!). Land on all four wheels for double points; a different trick right after the last one (within 2 s, while driving) raises the combo, the same trick again gives less. The points fill the boost bar at the bottom: when it is full, the jump is a super jump and Shift / LB gives 3 s of turbo.
+
+**Your car** is a sedan in your player colour with your name on the number plates, brake lights, a little exhaust steam and spinning wheels; in a LAN game every car shows its player's name.
+
+**Fun settings:** the car is made of rubber: after a crash or a hard landing it squashes and springs back (only for the eye). Settings → Fun switches the car jump, the stunt points (on, counter only, or off; always off in races) and the rubber car off, each on its own.
 
 ### 5. Play together (home network)
 Since version 0.1.0 you can play together with others in the same home network (Wi-Fi or cable), each on their own computer or Steam Deck. **Everyone needs the same version.**
