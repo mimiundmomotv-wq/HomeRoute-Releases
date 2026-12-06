@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.1.9 (6 December 2026) builds the same maps as 0.1.7 and 0.1.8 (map version 5)**: maps you rebuilt with 0.1.7 or later need no new rebuild. Coming from 0.1.6 or older: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it.
-> *0.1.9 baut dieselben Karten wie 0.1.7 und 0.1.8 (Kartenversion 5): mit 0.1.7 oder neuer gebaute Karten brauchen keinen neuen Bau. Von 0.1.6 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an.*
+> **0.1.10 (6 December 2026) builds the same maps as 0.1.7 to 0.1.9 (map version 5)**: maps you rebuilt with 0.1.7 or later need no new rebuild. Coming from 0.1.6 or older: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it.
+> *0.1.10 baut dieselben Karten wie 0.1.7 bis 0.1.9 (Kartenversion 5): mit 0.1.7 oder neuer gebaute Karten brauchen keinen neuen Bau. Von 0.1.6 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -83,12 +83,14 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 
 **Your car** is a sedan in your player colour with your name on the number plates, brake lights, a little exhaust steam and spinning wheels; in a LAN game every car shows its player's name.
 
+**Driving models:** "Arcade", the start setting, turns tighter and grips more in bends; "Standard" drives like a real car (as up to 0.1.9). Choose under Esc → Settings → Driving. In a LAN game the host chooses one for everyone.
+
 **Fun settings:** the car is made of rubber: after a crash or a hard landing it squashes and springs back (only for the eye). Settings → Fun switches the car jump, the stunt points (on, counter only, or off; always off in races) and the rubber car off, each on its own.
 
 ### 5. Play together (home network)
 Since version 0.1.0 you can play together with others in the same home network (Wi-Fi or cable), each on their own computer or Steam Deck. **Everyone needs the same version.**
 
-1. **One player hosts:** "Choose area" → pick an area → **"Host game"**. If the others don't have this area, tick **"Give the area to players who don't have it"** first (they then get the whole map, including where it is: see [Privacy](#privacy)).
+1. **One player hosts:** "Choose area" → pick an area → **"Host game"**. If the others don't have this area, tick **"Give the area to players who don't have it"** first (they then get the whole map, including where it is: see [Privacy](#privacy)). Beside it, **"Driving model for everyone"** picks Arcade or Standard for the whole game.
 2. **The others join:** **"Play together"** on the start screen lists the games in your network → pick the game → **"Join"** (or **"Get area"** first if you don't have it). Type your name there; pick your figure and colour beside it. **Every player has their own colour, first come, first served:** colours others already have are greyed out; 10 colours to pick from; you can switch to a free one during the game (Esc → Settings or the map). Traffic lights show the same colour for every player.
 3. **Not listed?** Guest Wi-Fi or a firewall may block it: type the address the host's screen shows under **"Join by address"**. The game uses UDP ports 7777 and 7778, and 7779 for sharing an area.
 
