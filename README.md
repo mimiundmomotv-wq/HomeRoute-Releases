@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.1.8 (6 December 2026) builds the same maps as 0.1.7 (map version 5)**: maps you rebuilt with 0.1.7 need no new rebuild. Coming from 0.1.6 or older: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it.
-> *0.1.8 baut dieselben Karten wie 0.1.7 (Kartenversion 5): mit 0.1.7 neu gebaute Karten brauchen keinen neuen Bau. Von 0.1.6 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an.*
+> **0.1.9 (6 December 2026) builds the same maps as 0.1.7 and 0.1.8 (map version 5)**: maps you rebuilt with 0.1.7 or later need no new rebuild. Coming from 0.1.6 or older: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it.
+> *0.1.9 baut dieselben Karten wie 0.1.7 und 0.1.8 (Kartenversion 5): mit 0.1.7 oder neuer gebaute Karten brauchen keinen neuen Bau. Von 0.1.6 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -79,7 +79,7 @@ A gamepad works as well as keyboard and mouse: Xbox-compatible (USB or Bluetooth
 
 **In the map:** zoom with the mouse wheel or the triggers, move it by right-dragging or with the right stick, point at a street for its name; click a place or search a street to jump there (gamepad: the left stick moves the pointer, A clicks). **In menus** the D-pad goes from button to button (the chosen one lights up), the left stick moves the pointer freely, A clicks, B goes back and the right stick scrolls; the triggers only zoom the map. Any gamepad works in the menus, also a second one beside the Steam Deck's controls. On the Steam Deck the gamepad also works in desktop mode (game started without Steam); in the map the D-pad moves the map. Right stick up looks up; Settings → "Invert gamepad Y" turns that round. Typing (area names, street search, comments) still needs a keyboard (Steam Deck: marking with the controls brings up Steam's keyboard; Steam + X opens and closes it).
 
-**Stunt points:** a trick scores, a plain jump does not. Spin, flip or roll the car in the air, fly over railings, water or roads, or turn it round with the handbrake from about 20 km/h (HANDBRAKE 180!). Land on all four wheels for double points; a different trick right after the last one (within 2 s, while driving) raises the combo, the same trick again gives less. The points fill the boost bar at the bottom: when it is full, the jump is a super jump and Shift / LB gives 3 s of turbo.
+**Stunt points:** a trick scores, a plain jump does not. Spin, flip or roll the car in the air (the trick ends once the car touches the ground with its body: an edge, a side, the roof), fly over railings, water or roads, or turn it round with the handbrake from about 20 km/h (HANDBRAKE 180!). Land on all four wheels for double points; a different trick right after the last one (within 2 s, while driving) raises the combo, the same trick again gives less. The points fill the boost bar at the bottom: when it is full, the jump is a super jump and Shift / LB gives 3 s of turbo.
 
 **Your car** is a sedan in your player colour with your name on the number plates, brake lights, a little exhaust steam and spinning wheels; in a LAN game every car shows its player's name.
 
