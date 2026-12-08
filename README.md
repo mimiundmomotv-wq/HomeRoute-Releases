@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.1.10 (6 December 2026) builds the same maps as 0.1.7 to 0.1.9 (map version 5)**: maps you rebuilt with 0.1.7 or later need no new rebuild. Coming from 0.1.6 or older: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it.
-> *0.1.10 baut dieselben Karten wie 0.1.7 bis 0.1.9 (Kartenversion 5): mit 0.1.7 oder neuer gebaute Karten brauchen keinen neuen Bau. Von 0.1.6 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an.*
+> **0.2.0 (8 December 2026) builds maps anew (map version 6)**: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it and shows what gets better (bridges, walls). New: Saxony.
+> *0.2.0 baut Karten neu (Kartenversion 6): jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an und zeigt, was besser wird (Brücken, Wände). Neu: Sachsen.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -45,7 +45,7 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
 
 ### 4. Play
 - **First time:** "Choose area" → "Starter Town" → **"Drive"**: a made-up village, playable at once.
-- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia** and **Mecklenburg-Vorpommern** (Germany, including the Baltic coast); other German states as far as they publish open 3D building data.
+- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia**, **Mecklenburg-Vorpommern** (Germany, including the Baltic coast) and **Saxony**; other German states as far as they publish open 3D building data.
 - **Choppy?** Choose **Low** in "Settings".
 
 **Keys and gamepad**
