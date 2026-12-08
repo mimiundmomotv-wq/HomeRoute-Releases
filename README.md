@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.2.0 (8 December 2026) builds maps anew (map version 6)**: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it and shows what gets better (bridges, walls). New: Saxony.
-> *0.2.0 baut Karten neu (Kartenversion 6): jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an und zeigt, was besser wird (Brücken, Wände). Neu: Sachsen.*
+> **0.2.1 (8 December 2026) builds the same maps as 0.2.0 (map version 6)**: maps you rebuilt with 0.2.0 need no new rebuild. Coming from 0.1.10 or older: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it. New: maps across the German–Polish border.
+> *0.2.1 baut dieselben Karten wie 0.2.0 (Kartenversion 6): mit 0.2.0 gebaute Karten brauchen keinen neuen Bau. Von 0.1.10 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an. Neu: Karten über die deutsch-polnische Grenze.*
 
 Drive and walk through real places, built on your PC from open map data.
 
@@ -45,7 +45,7 @@ Ever since I was a child, I have dreamed of a driving game set in the real world
 
 ### 4. Play
 - **First time:** "Choose area" → "Starter Town" → **"Drive"**: a made-up village, playable at once.
-- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia**, **Mecklenburg-Vorpommern** (Germany, including the Baltic coast) and **Saxony**; other German states as far as they publish open 3D building data.
+- **Build your own place:** "New area" → type a town or street → "Search" → click a result → choose the size → **"Create area"**. The data is downloaded and built, which takes a few minutes depending on the size. Works best in **North Rhine-Westphalia**, **Mecklenburg-Vorpommern** (Germany, including the Baltic coast) and **Saxony**, also across the German–Polish border (the Polish side downloads slowly, about half an hour for 3 × 3 km); other German states as far as they publish open 3D building data.
 - **Choppy?** Choose **Low** in "Settings".
 
 **Keys and gamepad**
@@ -153,7 +153,7 @@ Nothing is sent by the game itself. If you want to see what is inside, open the 
 - **Your rights:** you can ask what is stored, have it corrected or deleted, and withdraw your consent at any time by writing to the address above. You can also complain to a data protection authority.
 - **Email:** the address is a Gmail address, so your email is processed by Google.
 - **Asking for the USB stick image:** your email address and message are only used to answer your request, and deleted afterwards (legal basis: your request, Art. 6 (1) b GDPR). Logs you send from the stick are treated like feedback (above).
-- **What the game sends by itself:** nothing about you to the developer or anyone on the internet. When you search for a place under *New area*, the search text goes to OpenStreetMap's Nominatim service; creating an area downloads map data from the open-data servers of OpenStreetMap, the German states. Like any website, these see your IP address.
+- **What the game sends by itself:** nothing about you to the developer or anyone on the internet. When you search for a place under *New area*, the search text goes to OpenStreetMap's Nominatim service; creating an area downloads map data from the open-data servers of OpenStreetMap, the German states and, for areas reaching into Poland, Poland's GUGiK. Like any website, these see your IP address.
 - **Playing together** stays in your home network: a hosted game is announced there with the host's name and the area's name, and the players in a game see each other's names, figures, colours and where they are on the map. Only if the host ticks *Give the area to players who don't have it*, players who join get the area itself, which shows where it is.
 
 
@@ -168,7 +168,7 @@ Nothing is sent by the game itself. If you want to see what is inside, open the 
 - **Deine Rechte:** Du kannst jederzeit über die Adresse oben Auskunft verlangen, Daten berichtigen oder löschen lassen und deine Einwilligung widerrufen. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.
 - **E-Mail:** Die Adresse ist eine Gmail-Adresse, deine E-Mail wird also von Google verarbeitet.
 - **USB-Stick-Abbild anfragen:** Deine E-Mail-Adresse und Nachricht werden nur genutzt, um deine Anfrage zu beantworten, und danach gelöscht (Rechtsgrundlage: deine Anfrage, Art. 6 Abs. 1 lit. b DSGVO). Protokolle vom Stick, die du schickst, werden wie Feedback behandelt (oben).
-- **Was das Spiel selbst sendet:** nichts über dich an den Entwickler oder sonst jemanden im Internet. Suchst du unter *New area* nach einem Ort, geht der Suchtext an den Dienst Nominatim von OpenStreetMap; beim Erstellen eines Gebiets werden Kartendaten von den Open-Data-Servern von OpenStreetMap und der Bundesländer geladen. Wie jede Website sehen diese Server deine IP-Adresse.
+- **Was das Spiel selbst sendet:** nichts über dich an den Entwickler oder sonst jemanden im Internet. Suchst du unter *New area* nach einem Ort, geht der Suchtext an den Dienst Nominatim von OpenStreetMap; beim Erstellen eines Gebiets werden Kartendaten von den Open-Data-Servern von OpenStreetMap, der Bundesländer und, bei Gebieten bis nach Polen, des polnischen GUGiK geladen. Wie jede Website sehen diese Server deine IP-Adresse.
 - **Zusammen spielen** bleibt in deinem Heimnetz: Ein eröffnetes Spiel wird dort mit dem Namen des Gastgebers und dem Namen des Gebiets angekündigt, und die Mitspieler sehen gegenseitig Namen, Figuren, Farben und wo sie auf der Karte sind. Nur wenn der Gastgeber *Give the area to players who don't have it* ankreuzt, bekommen beitretende Spieler das Gebiet selbst, das zeigt, wo es liegt.
 
 ---
