@@ -1,7 +1,7 @@
 # Home Route – Downloads
 
-> **0.2.1 (8 December 2026) builds the same maps as 0.2.0 (map version 6)**: maps you rebuilt with 0.2.0 need no new rebuild. Coming from 0.1.10 or older: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it. New: maps across the German–Polish border.
-> *0.2.1 baut dieselben Karten wie 0.2.0 (Kartenversion 6): mit 0.2.0 gebaute Karten brauchen keinen neuen Bau. Von 0.1.10 oder älter: jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an. Neu: Karten über die deutsch-polnische Grenze.*
+> **0.2.2 (9 December 2026) builds maps anew (map version 7)**: rebuild each of your maps once (*Choose area* > *Rebuild...*); the area list offers it and shows what gets better (windows on round buildings, glass façades, parked cars, trees, tram crossings).
+> *0.2.2 baut Karten neu (Kartenversion 7): jede Karte einmal neu bauen (Choose area > Rebuild...); die Liste bietet es an und zeigt, was besser wird (Fenster an runden Gebäuden, Glasfassaden, geparkte Autos, Bäume, Straßenbahnübergänge).*
 
 Drive and walk through real places, built on your PC from open map data.
 
